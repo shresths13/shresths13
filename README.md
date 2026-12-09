@@ -1,31 +1,67 @@
-# Hi, I'm Shresth Singh 👋
+<p align="center">
+  <img src="./assets/banner.svg" alt="Shresth Singh — Developer Profile" width="100%"/>
+</p>
 
-Computer Science & Statistics and Data Science student at UMass Amherst | Commonwealth Honors College
+<p align="center">
+  <a href="https://www.linkedin.com/in/shresthsingh/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/shresths13?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
 
 ## About Me
 
-- Interested in Software Engineering, AI/ML, and Quantitative Finance
-- Exploring intelligent agents, LLMs, and AI security through research
-- Building scalable software and data-driven applications
-- Passionate about solving challenging computational problems
+Computer Science and Statistics & Data Science student at the University of Massachusetts Amherst, and a member of the Commonwealth Honors College.
 
-## Technical Skills
+I build software at the intersection of artificial intelligence, scalable systems, and quantitative computing. My interests span intelligent agents, applied machine learning, security, and algorithmic trading.
 
-**Languages:** Python, Java, C, C++, SQL, JavaScript
+## Featured Engineering Projects
 
-**AI/ML:** PyTorch, TensorFlow, LangChain, NumPy, Pandas
+| Project | Description | Stack |
+|---|---|---|
+| [Local AI Voice Assistant](https://github.com/shresths13/livekit-ai-voice-assistant) | Local conversational assistant with offline speech recognition, LLM inference, conversation memory, speech synthesis, and automated testing. | Python, Whisper, Ollama, LiveKit |
 
-**Development:** React, Django, Flutter, Git, Linux
+## Research & Engineering
 
-**Tools:** AWS, Unity, CARLA, LiveKit
+- **AI Security:** Exploring LLM security, access control, and multi-agent autonomous systems.
+- **Embodied AI:** Exploring intelligent agents and simulation-based environments.
+- **Algorithms:** Interested in online decision-making, optimization, and probabilistic modeling.
+- **Industry Experience:** Generative AI, full-stack development, mobile applications, and cloud security through internships at EY, Banyan Global Learning, Design O Web, and SRP Technologies.
+
+## Technical Arsenal
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Artificial Intelligence & Data Science**
+
+PyTorch · TensorFlow · LangChain · NumPy · Pandas · Whisper · Ollama
+
+**Software Engineering**
+
+React · Django · Flutter · REST APIs · Git · Linux · GitHub Actions
+
+**Infrastructure & Simulation**
+
+AWS · Unity · CARLA · LiveKit
 
 ## Current Focus
 
-- Agentic AI and large language models
-- Full-stack software engineering
-- Machine learning and statistical modeling
-- Algorithmic trading and quantitative research
+- Agentic AI and intelligent systems
+- High-performance software engineering
+- Quantitative research and algorithmic trading
+- Secure and reliable AI applications
 
-## Connect With Me
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shresthsingh/)
+<p align="center">
+  <i>Research. Engineer. Iterate.</i>
+</p>
