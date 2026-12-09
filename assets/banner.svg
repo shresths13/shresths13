@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#080d19"/>
+      <stop offset="1" stop-color="#14243d"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#23354d" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="280" rx="16" fill="url(#bg)"/>
+  <rect width="1000" height="280" rx="16" fill="url(#grid)"/>
+  <rect x="30" y="30" width="940" height="220" rx="12" fill="#0b1220" stroke="#334155"/>
+  <circle cx="55" cy="53" r="5" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <g font-family="monospace">
+    <text x="70" y="58" font-size="12" fill="#94a3b8">SYSTEM ONLINE / DEVELOPER PROFILE</text>
+    <text x="55" y="118" font-size="43" font-weight="bold" fill="#f8fafc">SHRESTH SINGH</text>
+    <text x="57" y="153" font-size="19" fill="#60a5fa">Software Engineering | AI/ML | Quantitative Computing</text>
+    <text x="57" y="185" font-size="15" fill="#94a3b8">CS + Statistics and Data Science @ UMass Amherst</text>
+    <text x="57" y="222" font-size="13" fill="#22d3ee">RESEARCH. ENGINEER. ITERATE.</text>
+    <rect x="300" y="210" width="8" height="15" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="30" y="268" width="940" height="3" rx="1.5" fill="#1e293b"/>
+  <rect x="30" y="268" width="150" height="3" rx="1.5" fill="#38bdf8">
+    <animate attributeName="x" values="30;820;30" dur="7s" repeatCount="indefinite"/>
+  </rect>
+</svg>
